@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>K-pop Fandom Project — Media</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="page">
+    <header class="site-header">
+      <h1 class="site-title">K-pop Fandom Project</h1>
+      <p class="site-tag">Audio and video examples of fandom moments</p>
+    </header>
+
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="essay.html">Essay</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a aria-current="page" href="media.html">Media</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="site-main">
+      <section class="two-col">
+        <article>
+          <h2>Encore Chants</h2>
+          <p>The sound of a K-pop show is not just the music from the stage, it’s also the crowd. Fans memorize official fanchants and yell them in perfect timing. Even without seeing the stage, you can tell when a chorus drops or a high note hits just from the way the audience reacts together.</p>
+          <audio controls>
+            <source src="media/fanchant.mp3" type="audio/mpeg" />
+          </audio>
+        </article>
+
+        <aside>
+          <img src="images/crowd.jpg" srcset="images/crowd-2x.jpg 2x"
+          alt="Crowd cheering" />
+        </aside>
+      </section>
+
+      <section class="two-col secondary">
+        <article>
+          <h2>Short Fancam Clip</h2>
+          <p>Fancams are handheld videos focused on one member or one moment. They often travel faster than official uploads and give fans a more personal point of view. Below is a fancam clip that I took by myself with camera for the Kpop idol I like during a concert. The watermark in the video is my X account.</p>
+        </article>
+
+        <aside>
+          <video controls poster="images/stage1.jpg">
+            <source src="media/fancam.mp4" type="video/mp4" />
+          </video>
+        </aside>
+      </section>
+
+      <section class="daily-section">
+        <h2 id="dailyMessage">Loading today’s K-pop message…</h2>
+
+        <button id="colorBtn">Change Header Color</button>
+        <button id="factBtn">Show Random Fandom Fact</button>
+
+        <p id="factOutput"></p>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 Irene Wang · <a href="../index.html">Assignments</a></p>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

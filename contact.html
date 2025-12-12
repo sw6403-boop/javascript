@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>K-pop Fandom Project — Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="page">
+    <header class="site-header">
+      <h1 class="site-title">K-pop Fandom Project</h1>
+      <p class="site-tag">Share your own fandom habits or thoughts</p>
+    </header>
+
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="essay.html">Essay</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="media.html">Media</a></li>
+        <li><a aria-current="page" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="site-main">
+      <section class="two-col">
+        <article>
+          <h2>Contact</h2>
+
+          <form action="https://formspree.io/f/movyvzly" method="POST">
+            <label>Name <input type="text" name="name" required></label>
+            <label>Email <input type="email" name="email" required></label>
+            <label>Message <textarea name="message" rows="5" required></textarea></label>
+            <button class="button" type="submit">Send</button>
+          </form>
+        </article>
+
+        <aside class="sidebox">
+          <h3>What you could share</h3>
+          <ul class="facts">
+            <li>Your first K-pop concert.</li>
+            <li>Your favorite comeback era.</li>
+            <li>Your fandom habits.</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="daily-section">
+        <h2 id="dailyMessage">Loading today’s K-pop message…</h2>
+
+        <button id="colorBtn">Change Header Color</button>
+        <button id="factBtn">Show Random Fandom Fact</button>
+
+        <p id="factOutput"></p>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 Irene Wang · <a href="../index.html">Assignments</a></p>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

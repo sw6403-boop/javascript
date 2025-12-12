@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>K-pop Fandom Project — Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="page">
+    <header class="site-header">
+      <h1 class="site-title">K-pop Fandom Project</h1>
+      <p class="site-tag">albums, fan art, and concert pictures</p>
+    </header>
+
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="essay.html">Essay</a></li>
+        <li><a aria-current="page" href="gallery.html">Gallery</a></li>
+        <li><a href="media.html">Media</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="site-main">
+      <section class="two-col">
+        <article>
+          <h2>Gallery</h2>
+          <p>A small set of images that highlights key Kpop elements such as merch, photocards, albums, performances, fan art, and the large-scale atmosphere of K-pop shows.</p>
+        </article>
+        <aside>
+          <img src="images/album1.jpg" srcset="images/album1-2x.jpg 2x"
+          alt="Assorted K-pop albums" />
+        </aside>
+      </section>
+
+      <section class="gallery" aria-label="Image gallery">
+        <figure>
+          <img src="images/album2.jpg" srcset="images/album2-2x.jpg 2x" alt="Album unboxing" />
+          <figcaption>Unboxing</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/stage1.jpg" srcset="images/stage1-2x.jpg 2x" alt="Stage" />
+          <figcaption>Stage design</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/stage2.jpg" srcset="images/stage2-2x.jpg 2x" alt="Arena" />
+          <figcaption>Arena scale</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/fanart1.jpg" srcset="images/fanart1-2x.jpg 2x" alt="Fan art" />
+          <figcaption>Fan art</figcaption>
+        </figure>
+      </section>
+
+      <section class="daily-section">
+        <h2 id="dailyMessage">Loading today’s K-pop message…</h2>
+
+        <button id="colorBtn">Change Header Color</button>
+        <button id="factBtn">Show Random Fandom Fact</button>
+
+        <p id="factOutput"></p>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 Irene Wang · <a href="../index.html">Assignments</a></p>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

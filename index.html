@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>K-pop Fandom Project — Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="page">
+    <header class="site-header">
+      <h1 class="site-title">K-pop Fandom Project</h1>
+      <p class="site-tag">A small site about fan cultures, platforms, and community practices</p>
+    </header>
+
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a aria-current="page" href="index.html">Home</a></li>
+        <li><a href="essay.html">Essay</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="media.html">Media</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="site-main">
+      <section class="two-col">
+        <article>
+          <h2>What this site is about</h2>
+          <p>
+            This mini-site looks at K-pop fandom the way students look at a case study: what fans do,
+            how platforms shape behavior, and why the community keeps people engaged even when the
+            schedule is packed and albums are pricey.
+          </p>
+          <p>
+            You’ll find a short essay, a gallery documenting light sticks, photocards, and stages,
+            and a small media section that highlights sounds and clips from shows.
+          </p>
+          <figure class="lead-figure">
+            <img src="images/hero.jpg" srcset="images/hero-2x.jpg 2x"
+            alt="Concert stage lights over a sea of fans holding light sticks" />
+            <figcaption>Fandom as a synchronized light show.</figcaption>
+          </figure>
+        </article>
+
+        <aside class="sidebox">
+          <h3>Quick facts</h3>
+          <ul class="facts">
+            <li>Fandom is organized around <em>eras</em> and comebacks.</li>
+            <li>Light sticks function as merch and signal.</li>
+            <li>“Streaming goals” coordinate fan labor online.</li>
+            <li>Fan accounts act like micro-press teams.</li>
+          </ul>
+
+          <h3>Jump in</h3>
+          <p><a class="button" href="essay.html">Read the essay</a></p>
+          <p><a class="button ghost" href="gallery.html">View the gallery</a></p>
+        </aside>
+      </section>
+
+      <section class="two-col secondary">
+        <article>
+          <h2>What Are K-pop Concerts in Korea Like?</h2>
+          <p>
+            Kpop concerts in Korea are large scale performances where fans gather to see their favorite idols sing and dance on stage. These concerts are known for their high production quality, advanced lighting and sound systems, and perfectly synchronized choreography. Fans and artists share a powerful emotional connection throughout the show, making the atmosphere energetic and immersive.
+          </p>
+        </article>
+        <aside>
+          <img src="images/crowd.jpg" srcset="images/crowd-2x.jpg 2x"
+          alt="Crowd at an arena waving light sticks" />
+        </aside>
+      </section>
+
+
+      <section class="daily-section">
+        <h2 id="dailyMessage">Loading today’s K-pop message…</h2>
+
+        <button id="colorBtn">Change Header Color</button>
+        <button id="factBtn">Show Random Fandom Fact</button>
+
+        <p id="factOutput"></p>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 Irene Wang · <a href="../index.html">Assignments</a></p>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
